@@ -57,7 +57,19 @@
   },
   {
     "experience_slug": "software-engineer-ea",
+    "skill_slug": "csharp"
+  },
+  {
+    "experience_slug": "software-engineer-ea",
+    "skill_slug": "electron"
+  },
+  {
+    "experience_slug": "software-engineer-ea",
     "skill_slug": "git"
+  },
+  {
+    "experience_slug": "software-engineer-ea",
+    "skill_slug": "react"
   },
   {
     "experience_slug": "software-engineer-intern-ea",
@@ -113,6 +125,10 @@
   },
   {
     "experience_slug": "software-engineer-tools-ea",
+    "skill_slug": "csharp"
+  },
+  {
+    "experience_slug": "software-engineer-tools-ea",
     "skill_slug": "docker"
   },
   {
@@ -122,6 +138,10 @@
   {
     "experience_slug": "software-engineer-tools-ea",
     "skill_slug": "electron"
+  },
+  {
+    "experience_slug": "software-engineer-tools-ea",
+    "skill_slug": "gitlab"
   },
   {
     "experience_slug": "software-engineer-tools-ea",
