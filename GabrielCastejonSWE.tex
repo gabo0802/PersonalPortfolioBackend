@@ -1,14 +1,19 @@
 \documentclass[10pt, letterpaper]{article}
 
 % Required Packages
-\usepackage[left=0.5in, right=0.5in, top=0.35in, bottom=0.35in]{geometry}
+\usepackage[left=0.5in, right=0.5in, top=0.4in, bottom=0.4in]{geometry}
 \usepackage{enumitem}
 \usepackage[colorlinks=true, urlcolor=blue, linkcolor=blue]{hyperref}
 \usepackage{titlesec}
 
 % Section Formatting
 \titleformat{\section}{\large\bfseries\uppercase}{}{0pt}{}[\titlerule]
-\titlespacing{\section}{0pt}{4pt}{4pt}
+\titlespacing{\section}{0pt}{6pt}{4pt}
+
+% One list style for every role, so spacing can be tuned in one place
+\newlist{bullets}{itemize}{1}
+\setlist[bullets]{label=$\bullet$, leftmargin=*, noitemsep, topsep=1pt, itemsep=1pt}
+\newcommand{\rolegap}{\vspace{1.5mm}}
 
 \begin{document}
 \pagestyle{empty}
@@ -16,80 +21,83 @@
 % --- Header ---
 \begin{center}
     \textbf{\huge GABRIEL CASTEJON} \\ \vspace{1.5mm}
-    +1 (954) 918-8054 $|$ \href{mailto:gabriel.castejon0802@gmail.com}{gabriel.castejon0802@gmail.com} $|$ \href{https://linkedin.com/in/gabriel-castejon}{LinkedIn}: gabriel-castejon $|$ \href{https://github.com/gabo0802}{GitHub}: gabo0802 
+    +1 (954) 918-8054 $|$ \href{mailto:gabriel.castejon0802@gmail.com}{gabriel.castejon0802@gmail.com} $|$ \href{https://linkedin.com/in/gabriel-castejon}{LinkedIn}: gabriel-castejon $|$ \href{https://github.com/gabo0802}{GitHub}: gabo0802
 \end{center}
 
 % --- Education ---
 \section*{Education}
-\noindent\textbf{University of Florida}: Bachelor of Science \hfill \textbf{Gainesville, FL} \\
-Major in Computer Science, Minors in Economics \& Business Administration \hfill MAY 2025 \\
-GPA: 3.79, Honors College
-
-\begin{itemize}[leftmargin=0pt, label={}, noitemsep, topsep=0pt, itemsep=0pt]
-    \item \underline{Awards and Achievements}: HSF Scholar of the Year Semi-Finalist (2025), HSF Scholar (2021 - 2025), HSF STEM Summit Mentor (2024-2025), HSF STEM Summit Scholar (Sep 2023), High School Valedictorian (May 2021)
-\end{itemize}
-
-% --- Skills ---
-\section*{Skills}
-\begin{itemize}[leftmargin=0pt, label={}, noitemsep, topsep=0pt, itemsep=0pt]
-    \item \underline{Technical Skills}: C++, Python, C\# , Java, TypeScript, Unity, Frostbite, SQL, React, AWS S3, Firebase, Docker, Electron
-    \item \underline{Project Management Tools}: Git, Perforce, Agile, Scrum, Jira, GitLab, CI / CD Pipeline Integrations, Vercel, Supabase
-    \item \underline{Languages}: English, Spanish
-\end{itemize}
+\noindent\textbf{University of Florida}: B.S. Computer Science, Minors in Economics \& Business Administration \hfill MAY 2025 \\
+GPA 3.79, Magna Cum Laude, Honors College. HSF Scholar of the Year Semi-Finalist (2025), HSF Scholar (2021 - 2025), HSF STEM Summit Mentor. ColorStack UF Vice President and national Chapter Ambassador. High School Valedictorian.
 
 % --- Experience ---
 \section*{Experience}
 
-\noindent\textbf{Electronic Arts} \hfill \textbf{Orlando, FL} \\
-Software Engineer $|$ AFL Tools \hfill MAY 2025 - PRESENT
-\begin{itemize}[leftmargin=*, noitemsep, topsep=1pt, itemsep=1pt]
-    \item Redesigned a React-based content change management tool to support searching and navigating \textbf{up to 1,000,000 changes} (a \textbf{200x increase} from the prior limit), utilizing selective rendering, lazy loading, and improved state management.
-    \item Migrated data connectivity from a legacy SQL database to direct server RPC commands using \textbf{C++, Angular, and .NET}, giving external teams access to \textbf{real-time} game server data.
-    \item Implemented a comprehensive unit testing framework to ensure stability, and helped debug tool issues through \textbf{SSH / docker} container management of our 5 microservices and \textbf{Splunk} and \textbf{Grafana} log indexing. 
-    \item Led an AI skill development initiative that reduced token usage for repetitive coding tasks and improved LLM context management across two codebases, compatible with Github Copilot and Claude Code.
-    \item Built an Electron GUI that automated full-stack setup of our content-management tool, enabling external stakeholders to self-serve repetitive changes and freeing the team for higher-priority work.
-\end{itemize}
+\noindent\textbf{Foundation Health} \hfill STARTING JAN 2027 \\
+Incoming Software Engineer
 
-\vspace{1.5mm}
-\noindent\textbf{CFB Modes}
-\begin{itemize}[leftmargin=*, noitemsep, topsep=1pt]
-    \item Fixed \textbf{30+ bugs} in \textit{CFB 26} and built the \textbf{C++} backend for the \textit{CFB 27} 'Dynasty Blueprint' support staff feature, utilizing internal data frameworks and server RPC integrations.
-\end{itemize}
+\rolegap
+\noindent\textbf{Electronic Arts (EA SPORTS)} \hfill \textbf{Orlando, FL} \\
+Software Engineer I \hfill MAY 2025 - JAN 2027
 
-\vspace{1.5mm}
-\noindent\textbf{EA Sports Academy}
-\begin{itemize}[leftmargin=*, noitemsep, topsep=1pt]
-    \item Led group assignments to implement new in-game screens and RPC commands, and directed a capstone project building \textbf{two new internal testing tools} using \textbf{Electron and .NET} to minimize Dev and QA testing time.
-\end{itemize}
+\rolegap
+\noindent\textit{American Football Live Tools (Madden NFL 27, College Football 27)}
+\begin{bullets}
+    \item Built the diff, merge-resolution, and build-comparison screens (\textbf{React, TypeScript}) in the core of EA's live-content platform, a shared tool also used by Battlefield, FC, and NHL teams.
+    \item Redesigned its change-review screens, replacing a 5,000-change limit with lazy loading and selective rendering that has handled \textbf{up to 1.4 million changes}.
+    \item Wrote \textbf{15+ C++ game-server RPCs and caches}, plus the \textbf{C\#/.NET and Angular} tools that call them, to replace direct database queries; shipped fixes across 6 Madden and College Football release branches.
+    \item Created an \textbf{Electron} desktop app that sets up the platform's full local stack with \textbf{Docker or Podman} and checks schema changes before they are applied; it began as a hackathon project and became an official team tool.
+    \item Wrote 5 technical design docs, reviewed \textbf{100+ merge requests}, supported designers, QA, and engineers across 280+ threads, and built shared AI coding skills for Claude Code and GitHub Copilot.
+\end{bullets}
 
-\vspace{1.5mm}
-\noindent\textbf{Software Engineering Intern $|$ Madden SHIELD Team} \hfill MAY 2024 - AUG 2024
-\begin{itemize}[leftmargin=*, noitemsep, topsep=1pt]
-    \item Built a full-stack web app using (\textbf{React, Python Flask, C\#}) to automate the developer kit leasing process, handling live data pulls and task scheduling via \textbf{Linux cron}.
-\end{itemize}
+\rolegap
+\noindent\textit{College Football Modes and EA SPORTS Academy}
+\begin{bullets}
+    \item Shipped \textbf{30+ live fixes} to \textit{College Football 26}'s Dynasty and Road to Glory modes, including closing a progression exploit, while keeping players' existing saves compatible.
+    \item Built the \textbf{C++} client and server support for the staff features in \textit{College Football 27}'s Dynasty Blueprint, and load-tested the server calls with a custom stress client and 24-user, 5-year simulations.
+    \item Led the Academy capstone, which built two internal tools; the released one, a Frostbite plugin in \textbf{Electron, React, and C\#}, searches \textbf{17,000 game-engine variables} and runs debug commands.
+\end{bullets}
 
-\vspace{1.5mm}
+\rolegap
+\noindent Software Engineering Intern $|$ Madden SHIELD Team \hfill MAY 2024 - AUG 2024
+\begin{bullets}
+    \item Built a full-stack web app (\textbf{React, Python Flask, C\#}) that automated dev-kit leasing with live data and \textbf{Linux cron}.
+\end{bullets}
+
+\rolegap
 \noindent\textbf{Google} \hfill \textbf{Seattle, WA} \\
 Software Engineering Intern $|$ Google Cloud Storage - Encryption \hfill AUG 2024 - NOV 2024
-\begin{itemize}[leftmargin=*, noitemsep, topsep=1pt, itemsep=1pt]
-    \item Designed and implemented a scalable solution to upgrade the encryption algorithm from AES-128 to AES-256 for 8 billion data points within Google Cloud Storage, leveraging internal tools analogous to \textbf{VS Code, Git, C++, Apache Beam, and Kubernetes}.
-    \item Authored and presented a detailed 10-page design document outlining project architecture, constraints, and implementation plans to cross-functional stakeholders \& implemented the solution through \textbf{10+} pull requests reviewed by the team.
-\end{itemize}
+\begin{bullets}
+    \item Designed and implemented an upgrade from AES-128 to AES-256 encryption for \textbf{8 billion data points} in Google Cloud Storage, using \textbf{C++} and internal equivalents of \textbf{Apache Beam and Kubernetes}.
+    \item Wrote and presented a 10-page design doc to cross-functional stakeholders; delivered it in \textbf{10+} reviewed pull requests.
+\end{bullets}
 
-\vspace{1.5mm}
+\rolegap
 \noindent\textbf{CodePath} \hfill \textbf{San Francisco, CA (Remote)} \\
 Tech Fellow $|$ Android App Development, Advanced Technical Interview Prep \hfill JAN 2023 - AUG 2024
-\begin{itemize}[leftmargin=*, noitemsep, topsep=1pt, itemsep=1pt]
-    \item Increased university outreach by \textbf{150\%} for students and \textbf{75\%} for tech fellows through marketing and training.
-    \item Taught around 40 students in class sessions for 10 weeks for each course, and, encouraging the \textbf{UMPIRE} method, resulted in a \textbf{70\%} improvement in problem-solving efficiency and technical interview preparation.
-\end{itemize}
+\begin{bullets}
+    \item Taught $\sim$40 students per 10-week course; grew participation \textbf{70\%}, student outreach \textbf{150\%}, and tech fellow outreach \textbf{75\%}.
+\end{bullets}
 
-% --- Involvement ---
-\section*{Involvement}
-\noindent\textbf{University of Florida}: Undergraduate Research \hfill \textbf{Gainesville, FL} \\
-Research (PRIMME AI Model) \hfill JAN 2023 - MAY 2025
-\begin{itemize}[leftmargin=*, noitemsep, topsep=1pt]
-    \item Contributed to the study of material grain microstructure growth using AI simulation techniques, proficiency in \textbf{PyTorch} and \textbf{TensorFlow}, and optimized code for statistical analysis and plot generation. Conducted \textbf{5 to 10} standardized benchmarks on the 3D model to validate its accuracy against real-world data.
+% --- Projects ---
+\section*{Projects and Research}
+\noindent\textbf{\href{https://github.com/gabo0802/DiffViewer}{DiffViewer}} $|$ Rust, Tauri, React, TypeScript, SQLite \hfill 2026
+\begin{bullets}
+    \item Built a desktop diff tool with a \textbf{Rust} backend, Git and Perforce integration, and a merge-conflict editor.
+\end{bullets}
+
+\rolegap
+\noindent\textbf{\href{https://github.com/EAGG-UF/PRIMME}{PRIMME}, University of Florida} $|$ Undergraduate Research Assistant \hfill JAN 2023 - MAY 2025
+\begin{bullets}
+    \item Ran and validated \textbf{PyTorch and TensorFlow} models that simulate grain growth in materials, benchmarking 3D results against real-world data.
+\end{bullets}
+
+% --- Skills ---
+\section*{Skills}
+\begin{itemize}[leftmargin=0pt, label={}, noitemsep, topsep=0pt, itemsep=0pt]
+    \item \textbf{Languages}: C++, TypeScript, C\#, Python, Java, Rust, SQL
+    \item \textbf{Frameworks and Engines}: React, Angular, .NET, Electron, Frostbite, Unity, Flask, PyTorch
+    \item \textbf{Tools}: Docker, Podman, Git, Perforce, GitLab CI/CD, AWS S3, Splunk, Grafana, Jira
+    \item \textbf{Spoken}: English, Spanish
 \end{itemize}
 
 \end{document}
