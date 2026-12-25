@@ -63,7 +63,7 @@ jobs:
           script: |
             await github.rest.repos.createDispatchEvent({
               owner: "gabo0802",
-              repo: "PersonalPortfolio2.0",
+              repo: "GabeCastejonPersonalPortfolio",
               event_type: "backend-updated",
               client_payload: {
                 backend_sha: process.env.BACKEND_SHA,

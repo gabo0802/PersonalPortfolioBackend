@@ -59,7 +59,7 @@ formatting without reordering rows).
 Pushing changes under `data/` (or the resume PDF) to `main` runs
 `notify-frontend.yml`, which redeploys the frontend. It needs a
 `FRONTEND_DISPATCH_TOKEN` secret that can trigger workflows in
-`gabo0802/PersonalPortfolio2.0`.
+`gabo0802/GabeCastejonPersonalPortfolio`.
 
 ## Adding content with an agent
 
